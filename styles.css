@@ -26,7 +26,7 @@
 }
 * { box-sizing: border-box; }
 body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; font: 1.0625rem/1.6 'DM Sans', system-ui, sans-serif; color: var(--ink); background: var(--paper); }
-main { flex: 1; }
+main { --page-gap: clamp(1.25rem, 3vw, 2rem); }
 h1, h2, h3, .wordmark { font-family: Outfit, system-ui, sans-serif; font-weight: 600; line-height: 1.14; }
 h1, h2, h3 { margin: 0; text-wrap: balance; }
 h1 { font-size: clamp(2.35rem, 6vw, 4.3rem); letter-spacing: -.03em; }
@@ -45,7 +45,7 @@ header { background: var(--teal); color: var(--white); border-bottom: 1px solid 
 nav { display: flex; flex-wrap: wrap; align-items: center; gap: .2rem 1.25rem; font-size: .94rem; }
 nav a { display: inline-flex; align-items: center; min-height: 2.75rem; color: var(--white); text-decoration: none; }
 nav a:hover, nav a[aria-current='page'] { color: var(--mint); text-decoration: underline; text-underline-offset: .35em; }
-.hero { background: var(--teal); color: var(--paper); padding-block: clamp(3rem, 8vw, 6.5rem); }
+.hero { background: var(--teal); color: var(--paper); padding-block: var(--page-gap); }
 .hero-grid { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); align-items: center; gap: clamp(2rem, 6vw, 5rem); }
 .hero p, .page-head p, .measure { max-width: 63ch; }
 .brand-panel { border: 1px solid #86b5b6; border-radius: 1.35rem; padding: clamp(1.5rem, 5vw, 4rem) 1rem; text-align: center; background: var(--teal); }
@@ -57,7 +57,7 @@ nav a:hover, nav a[aria-current='page'] { color: var(--mint); text-decoration: u
 .button:focus-visible { outline-color: var(--ink); }
 .hero .button:focus-visible { outline-color: white; }
 .section { padding-block: clamp(2.5rem, 6vw, 4.5rem); }
-.page-head { background: var(--paper); padding-block: clamp(2.5rem, 7vw, 5rem); }
+.page-head { background: var(--paper); padding-block: var(--page-gap); }
 .page-head h1 { color: var(--teal); }
 .page-head .name-origin { margin-top: 1.75rem; }
 .grid { display: grid; gap: 1.15rem; }
@@ -99,7 +99,7 @@ button:disabled { border-color: #ccdcd5; background: var(--mist); color: var(--i
 
 
 .package-process { margin-top: clamp(2.5rem, 6vw, 4rem); }
-.package-steps { grid-template-columns: repeat(4, minmax(0, 1fr)); list-style: none; margin: 1.2rem 0 1.5rem; padding: 0; }
+.package-steps { list-style: none; margin: 1.2rem 0 1.5rem; padding: 0; }
 .package-steps li { padding: 1rem; border-radius: .85rem; background: var(--mist); }
 .step-number { display: inline-grid; place-items: center; width: 2rem; height: 2rem; border-radius: 50%; background: var(--teal); color: var(--white); font-weight: 700; margin-bottom: .7rem; }
 .package-steps p { margin-top: .5rem; }
@@ -108,12 +108,29 @@ button:disabled { border-color: #ccdcd5; background: var(--mist); color: var(--i
 .package-answers details:last-child { border-bottom: 1px solid #ccdcd5; }
 .package-answers summary { cursor: pointer; color: var(--teal); font-weight: 700; min-height: 2.25rem; padding-block: .3rem; }
 .package-answers details p { margin: .35rem 0 .65rem; max-width: 65ch; }
-@media (max-width: 62rem) { .package-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 34rem) {
-  .package-steps { grid-template-columns: 1fr; gap: .65rem; }
+  .package-steps { gap: .65rem; }
   .package-steps li { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: .75rem; }
   .step-number { margin-bottom: 0; }
 }
 @media (max-width: 30rem) {
   .trust-bar ul { gap: .5rem; font-size: .875rem; }
 }
+
+/* Use the same content gap at each page opening and above the footer. */
+.page-head + .section { padding-top: 0; }
+.trust-bar + .section { padding-top: var(--page-gap); }
+main > .section:last-child { padding-bottom: var(--page-gap); }
+
+.package-process-groups, .package-ownership { margin-top: 1rem; }
+.package-steps h4 { margin: 0; font: 600 1.15rem/1.2 Outfit, system-ui, sans-serif; }
+.package-ownership { margin-bottom: 1rem; }
+.town-links { display: flex; flex-wrap: wrap; gap: .65rem; margin: 1rem 0 0; padding: 0; list-style: none; }
+.town-links .button { margin-top: 0; }
+
+.site-footer .footer-social { display: flex; gap: .5rem; }
+.site-footer .footer-social a { justify-content: center; width: 2.5rem; min-height: 2.5rem; border: 1px solid currentColor; border-radius: 50%; color: var(--gold); }
+.footer-social svg { width: 1.35rem; height: 1.35rem; }
+.copy-email { margin: 0; padding: .3rem .6rem; min-height: 2.5rem; cursor: pointer; }
+.copy-email:focus-visible { outline-color: var(--paper); }
+.copy-status { display: block; }

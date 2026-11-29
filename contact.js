@@ -33,3 +33,13 @@ enquiryForm.addEventListener('input', () => {
 });
 
 enquiryFields.disabled = false;
+
+const requestedPackage = new URLSearchParams(window.location.search).get('package');
+const packageSelect = enquiryForm.elements.package;
+const matchingPackage = Array.from(packageSelect.options).find(
+  (option) => option.dataset.package === requestedPackage,
+);
+if (matchingPackage) {
+  matchingPackage.defaultSelected = true;
+  matchingPackage.selected = true;
+}
