@@ -93,10 +93,15 @@ blockquote { margin: 0 0 .5rem; font-size: 1.15rem; }
 .enquiry-form label, .enquiry-form fieldset { display: block; margin-bottom: 1rem; }
 .enquiry-form input, .enquiry-form select, .enquiry-form textarea { width: 100%; padding: .6rem; margin-top: .25rem; }
 .enquiry-form fieldset label { display: block; margin-bottom: .25rem; }
-.phone-box { border: 2px solid #27704f; border-radius: 12px; padding: 1rem; text-align: center; background: #fff; }
+.phone-box { border: 2px solid #27704f; border-radius: 12px; padding: 1.25rem 1rem; text-align: center; background: #c7e9a5; }
+.phone-box a { font-size: 1.4rem; font-weight: 800; color: #183d28; text-decoration: none; }
+.phone-box small { display: block; margin-top: .25rem; color: #405348; }
 /* Footer: dark green band so it is clearly separate from the page */
 .footer { background: var(--deep); color: #fff; width: 100%; max-width: none; padding: 2.5rem clamp(1rem, 4vw, 3rem); display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.5rem; align-items: start; }
-.footer p, .footer li, .footer a { color: #e9f1e4; }
+.footer p, .footer li, .footer a { color: #e9f1e4; margin: .2rem 0; }
+.footer ul { list-style: none; margin: 0; padding: 0; }
+.footer .icon-row { display: flex; align-items: center; gap: .5rem; }
+.footer .icon-row svg { flex: none; }
 .footer h3 { color: #fff; margin-bottom: .5rem; }
 @media (max-width: 760px) {
   .enquiry-grid { grid-template-columns: 1fr; }
