@@ -131,46 +131,46 @@
     <section class="wrap section contact" id="enquire" aria-labelledby="enquiry-title">
       <h2 id="enquiry-title">Send us an enquiry</h2>
       <p>Tell us a little about the job and we will get back to you with a quote.</p>
-      <div style="display:grid;grid-template-columns:1fr 1.4fr;gap:1.5rem;align-items:start;">
-        <div style="background:#f2f2f2;border-radius:12px;padding:1.25rem;">
+      <div class="enquiry-grid">
+        <div class="enquiry-info">
           <h3>Book a time</h3>
           <p>Pick a day and time that suits, weekdays 9am–2pm. Brittany will confirm the price before your booking is locked in.</p>
           <p><button class="button" type="button" disabled>Book a time (coming soon)</button></p>
           <h3>Give us a call</h3>
           <p>Talk to Brittany about your job, your dates, or anything you are not sure about.</p>
-          <p style="border:2px solid #27704f;border-radius:12px;padding:1rem;text-align:center;background:#fff;"><strong style="font-size:1.25rem;"><a href="tel:+61448264992">0448 264 992</a></strong></p>
+          <p class="phone-box"><strong style="font-size:1.25rem;"><a href="tel:+61448264992">0448 264 992</a></strong></p>
           <h3>Service area</h3>
           <p>Toowoomba, Highfields and surrounds</p>
           <h3>Booking times</h3>
           <p>Weekdays 9am–2pm</p>
           <p>We reply by email, usually within two business days.</p>
         </div>
-        <form id="enquiry-form" style="background:#fff;border:1px solid #ddd;border-radius:12px;padding:1.25rem;">
-          <label>Your name<br><input name="name" required style="width:100%;padding:.6rem;margin:.25rem 0 1rem;"></label>
-          <label>Phone<br><input name="phone" type="tel" required style="width:100%;padding:.6rem;margin:.25rem 0 1rem;"></label>
-          <label>Email<br><input name="email" type="email" required style="width:100%;padding:.6rem;margin:.25rem 0 1rem;"></label>
+        <form id="enquiry-form" class="enquiry-form">
+          <label>Your name<br><input name="name" required></label>
+          <label>Phone<br><input name="phone" type="tel" required></label>
+          <label>Email<br><input name="email" type="email" required></label>
           <label>Type of clean<br>
-            <select name="service" style="width:100%;padding:.6rem;margin:.25rem 0 1rem;">
+            <select name="service">
               <option>Domestic cleaning</option>
               <option>Bond &amp; move-in cleaning</option>
               <option>Kitchen &amp; bathroom deep clean</option>
               <option>Something else / not sure</option>
             </select></label>
-          <label>Suburb<br><input name="suburb" placeholder="e.g. Highfields" style="width:100%;padding:.6rem;margin:.25rem 0 1rem;"></label>
-          <label>Preferred date<br><input name="date" type="date" style="width:100%;padding:.6rem;margin:.25rem 0 1rem;"></label>
-          <fieldset style="border:1px solid #ddd;border-radius:8px;margin:0 0 1rem;"><legend>Service area — tick yours</legend>
-            <label style="display:block;"><input type="checkbox" name="area" value="Toowoomba"> Toowoomba</label>
-            <label style="display:block;"><input type="checkbox" name="area" value="Highfields"> Highfields</label>
-            <label style="display:block;"><input type="checkbox" name="area" value="Oakey"> Oakey</label>
-            <label style="display:block;"><input type="checkbox" name="area" value="Biddeston"> Biddeston</label>
-            <label style="display:block;"><input type="checkbox" name="area" value="Quinalow"> Quinalow</label>
-            <label style="display:block;"><input type="checkbox" name="area" value="Maclagan"> Maclagan</label>
-            <label style="display:block;"><input type="checkbox" name="area" value="Goombungee"> Goombungee</label>
-            <label style="display:block;"><input type="checkbox" name="area" value="Hampton"> Hampton</label>
-            <label style="display:block;"><input type="checkbox" name="area" value="Crows Nest"> Crows Nest</label>
-            <label style="display:block;"><input type="checkbox" name="area" value="Dalby"> Dalby</label>
+          <label>Suburb<br><input name="suburb" placeholder="e.g. Highfields"></label>
+          <label>Preferred date<br><input name="date" type="date"></label>
+          <fieldset><legend>Service area — tick yours</legend>
+            <label><input type="checkbox" name="area" value="Toowoomba"> Toowoomba</label>
+            <label><input type="checkbox" name="area" value="Highfields"> Highfields</label>
+            <label><input type="checkbox" name="area" value="Oakey"> Oakey</label>
+            <label><input type="checkbox" name="area" value="Biddeston"> Biddeston</label>
+            <label><input type="checkbox" name="area" value="Quinalow"> Quinalow</label>
+            <label><input type="checkbox" name="area" value="Maclagan"> Maclagan</label>
+            <label><input type="checkbox" name="area" value="Goombungee"> Goombungee</label>
+            <label><input type="checkbox" name="area" value="Hampton"> Hampton</label>
+            <label><input type="checkbox" name="area" value="Crows Nest"> Crows Nest</label>
+            <label><input type="checkbox" name="area" value="Dalby"> Dalby</label>
           </fieldset>
-          <label>Tell us about the job<br><textarea name="message" rows="4" placeholder="How many bedrooms / bathrooms? Moving out? Any ovens, windows or walls?" style="width:100%;padding:.6rem;margin:.25rem 0 1rem;"></textarea></label>
+          <label>Tell us about the job<br><textarea name="message" rows="4" placeholder="How many bedrooms / bathrooms? Moving out? Any ovens, windows or walls?"></textarea></label>
           <p>If you are moving out, include your handover date above.</p>
           <button class="button" type="submit">Send enquiry</button>
           <p><small>Your enquiry opens in your email app, addressed to Brittany — rbgrant.familytrust@hotmail.com. Photos can be attached there.</small></p>
