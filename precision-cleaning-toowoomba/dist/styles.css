@@ -107,3 +107,5 @@ blockquote { margin: 0 0 .5rem; font-size: 1.15rem; }
   .enquiry-grid { grid-template-columns: 1fr; }
   .footer { grid-template-columns: 1fr; }
 }
+
+.enquiry-form select { width: 100%; max-width: 100%; box-sizing: border-box; padding-right: 2.25rem; }
