@@ -11,6 +11,8 @@
 - Keep the original look: teal #0e4a5a, green #27704f, mist #e4f1ec, gold #f2c66d, ink #0b2a33. Big titles, easy-to-read type, separated boxes, visual space.
 - Main navigation, in this order: Home, Packages & Pricing, Why Hīkoi?, FAQs, Get Started.
 - Footer on every page must keep: Hīkoi Digital, ABN 75 947 358 191, Coastal Queensland, Australia, hello@hikoidigital.com.
+- Every page must carry a canonical link pointing to its one true address (home page to https://hikoidigital.com/, other pages to their .html address).
+- No 200 rewrite in _redirects that serves a page at a second address. A second address must 301 to the one true address.
 
 ## Prices and facts — do not change these
 - Simple Start: one page, $450 fixed, 1 revision round.
